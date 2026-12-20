@@ -1,0 +1,39 @@
+                        precision    recall  f1-score   support
+
+   Atividade Econômica      0.143     0.125     0.133         8
+       Contas Públicas      0.857     0.750     0.800         8
+              Inflação      0.556     0.625     0.588         8
+   Mercado de Trabalho      0.556     0.625     0.588         8
+    Política Monetária      1.000     0.875     0.933         8
+Setor Externo e Câmbio      0.778     0.875     0.824         8
+
+              accuracy                          0.646        48
+             macro avg      0.648     0.646     0.644        48
+          weighted avg      0.648     0.646     0.644        48
+
+Ordem da matriz: ['Atividade Econômica', 'Contas Públicas', 'Inflação', 'Mercado de Trabalho', 'Política Monetária', 'Setor Externo e Câmbio']
+[[1 1 2 3 0 1]
+ [1 6 0 0 0 1]
+ [2 0 5 1 0 0]
+ [2 0 1 5 0 0]
+ [0 0 1 0 7 0]
+ [1 0 0 0 0 7]]
+
+Erros:
+9 | Gasolina sobe 1,8% nas bombas e pesa no índice de preços de outubro | real: Inflação | previsto: Atividade Econômica
+17 | Gastos com benefícios previdenciários crescem 8,1% e pressionam o teto de gastos | real: Contas Públicas | previsto: Setor Externo e Câmbio
+19 | Confiança da indústria sobe 1,6 ponto em outubro, aponta FGV IBRE | real: Atividade Econômica | previsto: Inflação
+20 | Inflação de serviços segue resistente e preocupa analistas | real: Inflação | previsto: Mercado de Trabalho
+21 | Brasil mantém uma das maiores taxas de juros reais do mundo, mostra ranking | real: Política Monetária | previsto: Inflação
+23 | Reajustes salariais em negociações coletivas superam a inflação pelo décimo mês seguido | real: Mercado de Trabalho | previsto: Inflação
+28 | Subutilização da força de trabalho cai para 15,7% e é a menor desde 2015 | real: Mercado de Trabalho | previsto: Atividade Econômica
+32 | Volume de serviços sobe 0,5% em agosto e atinge patamar recorde | real: Atividade Econômica | previsto: Mercado de Trabalho
+34 | Safra recorde de soja eleva a projeção de crescimento do PIB agropecuário | real: Atividade Econômica | previsto: Mercado de Trabalho
+35 | Câmara aprova regulamentação da reforma tributária e define alíquota de referência | real: Contas Públicas | previsto: Atividade Econômica
+38 | Importações de bens de capital caem 5% e refletem juros elevados | real: Setor Externo e Câmbio | previsto: Atividade Econômica
+43 | IBC-Br indica expansão de 0,3% da atividade econômica em setembro | real: Atividade Econômica | previsto: Inflação
+44 | Taxa de investimento atinge 17,8% do PIB e acende otimismo sobre a oferta | real: Atividade Econômica | previsto: Setor Externo e Câmbio
+48 | Produção industrial recua 0,9% em abril e interrompe sequência de altas | real: Atividade Econômica | previsto: Mercado de Trabalho
+49 | Rendimento médio real dos trabalhadores atinge o maior valor da série | real: Mercado de Trabalho | previsto: Atividade Econômica
+58 | Energia elétrica puxa a alta do IPCA-15 de agosto | real: Inflação | previsto: Atividade Econômica
+59 | Uso da capacidade instalada da indústria sobe para 81,6% em junho | real: Atividade Econômica | previsto: Contas Públicas
