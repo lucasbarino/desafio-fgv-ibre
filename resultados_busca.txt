@@ -1,0 +1,19 @@
+Consulta: déficit fiscal e endividamento do governo
+1 | 0.7773 | Despesa com juros da dívida pública chega a 6,2% do PIB em doze meses
+40 | 0.7578 | Governo central tem déficit primário de R$ 18,4 bilhões em maio
+60 | 0.7381 | Dívida bruta do governo geral sobe para 78,1% do PIB
+
+Consulta: queda da atividade industrial
+63 | 0.7134 | Indústria fecha vagas em dois meses seguidos, mostram dados do Caged
+48 | 0.6048 | Produção industrial recua 0,9% em abril e interrompe sequência de altas
+41 | 0.5637 | INCC-M sobe 0,62% e custo da construção reflete reajuste da mão de obra
+
+Consulta: valorização do dólar e impacto nas exportações
+22 | 0.5960 | Dólar fecha acima de R$ 5,50 com aversão a risco no exterior
+6 | 0.5507 | Real tem a maior desvalorização entre moedas emergentes em 2024
+38 | 0.5453 | Importações de bens de capital caem 5% e refletem juros elevados
+
+Consulta: aumento dos preços dos alimentos
+51 | 0.5808 | IPC-S acelera na segunda quadrissemana de julho com alta dos alimentos in natura
+42 | 0.5786 | IPA agropecuário recua e reduz pressão sobre os preços ao consumidor
+56 | 0.5643 | IPCA de março desacelera para 0,16% com alívio nos preços de alimentos

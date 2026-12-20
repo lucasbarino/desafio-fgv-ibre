@@ -56,7 +56,48 @@ Além das três consultas obrigatórias, escolhi "aumento dos preços dos alimen
 
 <!-- BUSCA_INICIO -->
 
-A geração dos embeddings e a execução das quatro consultas ainda não foram verificadas: o ambiente inicial não tinha acesso ao download do modelo. Os IDs e scores reais serão inseridos aqui ao executar o pipeline completo. Não foram estimados scores manualmente.
+**déficit fiscal e endividamento do governo**
+
+| ID | Score | Título |
+|---|---:|---|
+| 1 | 0.7773 | Despesa com juros da dívida pública chega a 6,2% do PIB em doze meses |
+| 40 | 0.7578 | Governo central tem déficit primário de R$ 18,4 bilhões em maio |
+| 60 | 0.7381 | Dívida bruta do governo geral sobe para 78,1% do PIB |
+
+Pela referência de leitura, 3 dos três resultados abordam diretamente pelo menos um dos aspectos da consulta e 0 são relacionados de forma indireta ou parcial. As notícias 1 e 60 tratam da dívida; 39 e 40 tratam do déficit. A notícia 50 fala de déficit externo, não fiscal.
+
+**queda da atividade industrial**
+
+| ID | Score | Título |
+|---|---:|---|
+| 63 | 0.7134 | Indústria fecha vagas em dois meses seguidos, mostram dados do Caged |
+| 48 | 0.6048 | Produção industrial recua 0,9% em abril e interrompe sequência de altas |
+| 41 | 0.5637 | INCC-M sobe 0,62% e custo da construção reflete reajuste da mão de obra |
+
+Pela referência de leitura, 1 dos três resultados abordam diretamente pelo menos um dos aspectos da consulta e 1 são relacionados de forma indireta ou parcial. A notícia 48 descreve queda da produção. As notícias 19 e 59 falam de alta de indicadores industriais, e não de queda. A 63 aborda emprego industrial, não produção.
+Os demais resultados não estavam na referência inicial de relevância e precisam de revisão qualitativa.
+
+**valorização do dólar e impacto nas exportações**
+
+| ID | Score | Título |
+|---|---:|---|
+| 22 | 0.5960 | Dólar fecha acima de R$ 5,50 com aversão a risco no exterior |
+| 6 | 0.5507 | Real tem a maior desvalorização entre moedas emergentes em 2024 |
+| 38 | 0.5453 | Importações de bens de capital caem 5% e refletem juros elevados |
+
+Pela referência de leitura, 2 dos três resultados abordam diretamente pelo menos um dos aspectos da consulta e 1 são relacionados de forma indireta ou parcial. O corpus aborda câmbio e exportações em notícias distintas. As notícias 6 e 22 descrevem valorização do dólar; 18, 24 e 45 tratam de exportações, mas não estabelecem que o dólar causou seu desempenho. A 47 tem apenas uma palavra.
+
+**aumento dos preços dos alimentos**
+
+| ID | Score | Título |
+|---|---:|---|
+| 51 | 0.5808 | IPC-S acelera na segunda quadrissemana de julho com alta dos alimentos in natura |
+| 42 | 0.5786 | IPA agropecuário recua e reduz pressão sobre os preços ao consumidor |
+| 56 | 0.5643 | IPCA de março desacelera para 0,16% com alívio nos preços de alimentos |
+
+Pela referência de leitura, 1 dos três resultados abordam diretamente pelo menos um dos aspectos da consulta e 2 são relacionados de forma indireta ou parcial. A notícia 51 trata da alta de alimentos. As notícias 15, 42 e 56 descrevem redução ou alívio dos preços, portanto são relacionadas ao tema, mas têm direção diferente.
+
+Essa referência é uma checagem qualitativa pequena, não um gabarito oficial nem uma avaliação abrangente da busca.
 
 <!-- BUSCA_FIM -->
 

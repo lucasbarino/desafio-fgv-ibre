@@ -1,0 +1,82 @@
+[
+  {
+    "consulta": "déficit fiscal e endividamento do governo",
+    "artigos": [
+      {
+        "id": 1,
+        "titulo": "Despesa com juros da dívida pública chega a 6,2% do PIB em doze meses",
+        "score": 0.7773103713989258
+      },
+      {
+        "id": 40,
+        "titulo": "Governo central tem déficit primário de R$ 18,4 bilhões em maio",
+        "score": 0.7578200697898865
+      },
+      {
+        "id": 60,
+        "titulo": "Dívida bruta do governo geral sobe para 78,1% do PIB",
+        "score": 0.7380638122558594
+      }
+    ]
+  },
+  {
+    "consulta": "queda da atividade industrial",
+    "artigos": [
+      {
+        "id": 63,
+        "titulo": "Indústria fecha vagas em dois meses seguidos, mostram dados do Caged",
+        "score": 0.7134472131729126
+      },
+      {
+        "id": 48,
+        "titulo": "Produção industrial recua 0,9% em abril e interrompe sequência de altas",
+        "score": 0.6047987341880798
+      },
+      {
+        "id": 41,
+        "titulo": "INCC-M sobe 0,62% e custo da construção reflete reajuste da mão de obra",
+        "score": 0.5637387633323669
+      }
+    ]
+  },
+  {
+    "consulta": "valorização do dólar e impacto nas exportações",
+    "artigos": [
+      {
+        "id": 22,
+        "titulo": "Dólar fecha acima de R$ 5,50 com aversão a risco no exterior",
+        "score": 0.5960303544998169
+      },
+      {
+        "id": 6,
+        "titulo": "Real tem a maior desvalorização entre moedas emergentes em 2024",
+        "score": 0.5507364273071289
+      },
+      {
+        "id": 38,
+        "titulo": "Importações de bens de capital caem 5% e refletem juros elevados",
+        "score": 0.5452679395675659
+      }
+    ]
+  },
+  {
+    "consulta": "aumento dos preços dos alimentos",
+    "artigos": [
+      {
+        "id": 51,
+        "titulo": "IPC-S acelera na segunda quadrissemana de julho com alta dos alimentos in natura",
+        "score": 0.5807812213897705
+      },
+      {
+        "id": 42,
+        "titulo": "IPA agropecuário recua e reduz pressão sobre os preços ao consumidor",
+        "score": 0.5785776376724243
+      },
+      {
+        "id": 56,
+        "titulo": "IPCA de março desacelera para 0,16% com alívio nos preços de alimentos",
+        "score": 0.564264178276062
+      }
+    ]
+  }
+]
